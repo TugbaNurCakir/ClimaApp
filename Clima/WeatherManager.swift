@@ -8,7 +8,7 @@ protocol WeatherManagerDelegate {
     func didFailWithError(error: Error)
 }
 struct WeatherManager {
-    let weatherURL = "https://api.openweathermap.org/data/2.5/weather?appid=a89de6931e7defe56785ccec6335de30&units=metric"
+    let weatherURL = "https://api.openweathermap.org/data/2.5/weather?appid=***&units=metric"
     
     var delegate: WeatherManagerDelegate?
     
